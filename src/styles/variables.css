@@ -1,0 +1,42 @@
+/* ========== VARIABLES.CSS ========== */
+
+/* ===== Light Theme ===== */
+:root {
+  --bg: #f6f8fb; /* soft light background */
+  --bg-gradient: linear-gradient(135deg, #f6f8fb, #e0e7ff);
+  --card: #ffffff; /* pure white card */
+  --card-shadow: rgba(0,0,0,0.08);
+  --text: #111827; /* dark text */
+  --text-secondary: #4b5563; /* secondary text */
+  --accent: #2a9d8f; /* teal accent */
+  --accent-hover: #1f7a6c; /* darker teal on hover */
+  --accent-glow: rgba(42, 157, 143, 0.5); /* glow for buttons/cards */
+  --border-radius: 16px;
+  --transition-speed: 0.35s;
+}
+
+/* ===== Dark Theme ===== */
+[data-theme='dark'] {
+  --bg: #0b1220; /* deep dark background */
+  --bg-gradient: linear-gradient(135deg, #0b1220, #1a2030);
+  --card: #0f1724; /* dark card */
+  --card-shadow: rgba(0,0,0,0.4);
+  --text: #e6eef6; /* light text */
+  --text-secondary: #a0aec0; /* secondary text */
+  --accent: #2a9d8f; /* same teal accent */
+  --accent-hover: #1f7a6c;
+  --accent-glow: rgba(42, 157, 143, 0.6);
+  --border-radius: 16px;
+  --transition-speed: 0.35s;
+}
+
+/* ===== Additional Styling Variables ===== */
+:root {
+  --btn-padding: 12px 20px;
+  --input-padding: 10px 14px;
+  --shadow-light: 0 10px 30px rgba(0,0,0,0.08);
+  --shadow-dark: 0 10px 30px rgba(0,0,0,0.3);
+  --font-primary: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  --font-secondary: "Poppins", sans-serif;
+  --blur-glass: 12px;
+}

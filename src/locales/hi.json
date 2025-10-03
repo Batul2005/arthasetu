@@ -1,0 +1,24 @@
+{
+  "appName": "अर्थसेतु",
+  "welcome": "अर्थसेतु में आपका स्वागत है",
+  "login": "लॉगिन",
+  "register": "रजिस्टर",
+  "logout": "लॉगआउट",
+  "deposit": "जमा",
+  "withdraw": "निकासी",
+  "transfer": "हस्तांतरण",
+  "balance": "बैलेंस",
+  "passbook": "पासबुक",
+  "profile": "प्रोफ़ाइल",
+  "contact": "संपर्क",
+  "dashboard": "डैशबोर्ड",
+  "voice": {
+    "speak": "बोलें",
+    "listen": "सुनें",
+    "listening": "सुन रहा है...",
+    "welcome": "नमस्ते! मैं अर्थसेतु सहायक हूँ।",
+    "yourBalance": "आपका वर्तमान बैलेंस है: ",
+    "noAccount": "कोई खाता नहीं मिला।",
+    "didntUnderstand": "क्षमा करें, समझ नहीं आया।"
+  }
+}

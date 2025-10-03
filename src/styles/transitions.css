@@ -1,0 +1,61 @@
+/* ========== GLOBAL TRANSITIONS ========== */
+
+/* Smooth general transitions */
+* {
+  transition-property: background, color, transform, box-shadow, opacity, border-color;
+  transition-duration: 0.3s;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Hover "beat" effect for buttons */
+button:hover, .btn {
+  transform: scale(1.08);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+/* Slight lift for cards and panels */
+.dashboard-card:hover, .card {
+  transform: translateY(-6px) scale(1.02);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+}
+
+/* Smooth input focus glow */
+input:focus, select:focus, textarea:focus {
+  border-color: #f39c12;
+  box-shadow: 0 0 12px rgba(243,156,18,0.5);
+  transform: scale(1.01);
+}
+
+/* Link underline animation */
+a {
+  transition: color 0.25s ease, transform 0.25s ease;
+}
+a:hover {
+  transform: scale(1.05);
+  color: #f39c12;
+}
+
+/* Marquee/scrolling elements */
+.marquee p {
+  transition: transform 0.2s linear;
+}
+
+/* Optional: subtle fade for appearing elements */
+.fade, .animate {
+  opacity: 0;
+  transform: translateY(10px);
+  transition: opacity 0.4s ease, transform 0.4s ease;
+}
+.fade.show, .animate.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Neon/beat pulse effect for special elements */
+.pulse {
+  animation: pulseBeat 1.2s infinite;
+}
+@keyframes pulseBeat {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+}

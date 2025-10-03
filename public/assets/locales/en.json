@@ -1,0 +1,24 @@
+{
+  "appName": "ArthaSetu",
+  "welcome": "Welcome to ArthaSetu",
+  "login": "Login",
+  "register": "Register",
+  "logout": "Logout",
+  "deposit": "Deposit",
+  "withdraw": "Withdraw",
+  "transfer": "Transfer",
+  "balance": "Balance",
+  "passbook": "Passbook",
+  "profile": "Profile",
+  "contact": "Contact",
+  "dashboard": "Dashboard",
+  "voice": {
+    "speak": "Speak",
+    "listen": "Listen",
+    "listening": "Listening...",
+    "welcome": "Hello! I am ArthaSetu assistant.",
+    "yourBalance": "Your current balance is: ",
+    "noAccount": "no account found.",
+    "didntUnderstand": "Sorry, I didn't understand."
+  }
+}
